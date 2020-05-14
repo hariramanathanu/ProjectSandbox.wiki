@@ -1,0 +1,3 @@
+Finance Minister Nirmala Sitharaman addressed the media today. In her address, she spelled out the details about the Rs 20 lakh crore stimulus package announced by Prime Minister Narendra Modi on Tuesday, to support an economy battered by a sweeping weeks-long lockdown to fight the novel coronavirus.
+
+Sitharaman, while addressing the media said that Prime Minister laid out a comprehensive vision, and that vision was laid out after wide consultations with several sections of the society. She also listed out economic reforms brought in 2014-19 regime of Modi Government. 
